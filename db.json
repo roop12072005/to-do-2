@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "text": "Learn React fundamentals",
+      "completed": false,
+      "category": "Personal",
+      "dueDate": "2026-06-10",
+      "priority": "high",
+      "order": 1
+    },
+    {
+      "id": "2",
+      "text": "Connect the app to JSON Server",
+      "completed": false,
+      "category": "Work",
+      "dueDate": "2026-06-01",
+      "priority": "medium",
+      "order": 3
+    },
+    {
+      "id": "3",
+      "text": "Buy groceries",
+      "completed": false,
+      "category": "Shopping",
+      "dueDate": "2026-06-05",
+      "priority": "low",
+      "order": 2
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
